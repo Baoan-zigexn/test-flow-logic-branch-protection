@@ -1,7 +1,11 @@
 name: ci
 on: [push, pull_request]
 jobs:
-  build:
+  build-php:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
+  build-js:
     runs-on: ubuntu-latest
     steps:
       - run: echo ok
